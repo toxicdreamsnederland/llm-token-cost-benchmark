@@ -1,0 +1,18 @@
+{
+  "name": "llm-token-cost-benchmark",
+  "version": "1.0.0",
+  "description": "Deterministic LLM token spend estimator CLI and atomic PostgreSQL/Supabase credit-cap DDL pattern.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tokenledger.dynonode.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toxicdreamsnederland/llm-token-cost-benchmark.git"
+  },
+  "bin": {
+    "tokenledger": "./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
